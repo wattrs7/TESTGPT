@@ -1,4 +1,8 @@
-general set up.
+computer requirements 
+-python3
+
+
+general set up
 -run the following command
     -pip install -r requirements.txt
 -create two files
@@ -13,7 +17,7 @@ to run virtual environment (on mac)
 
 
 
-Procuring an api key
+Procuring an api key/charging for usage
 
 -go to platform.openai.com
 -create account if you don't have one
