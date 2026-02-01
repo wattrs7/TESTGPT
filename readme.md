@@ -1,6 +1,9 @@
 computer requirements 
 -python3
 
+**Get the project**
+- Go to https://github.com/wattrs7/TESTGPT.git and clone the repo (or pull the latest if you already have it).
+- Open a terminal in the project folder, then follow the setup below.
 
 general set up
 -run the following command
@@ -8,7 +11,7 @@ general set up
 -create two files
     -.gitignore
     -.env
-    -open .getignore and type .env
+    -open .gitignore and type .env
     -save file
     -.env file in file tree should should shade
 
